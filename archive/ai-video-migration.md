@@ -37,7 +37,7 @@
 - 原默认分支上有 1483 个文件；包括作品、源工程、工具、缩略图和制作文档。
 - 原仓有 12 个分支（下表）。建议把分支保存在 `legacy/ai-video/*` 命名空间，避免覆盖本仓现有分支。
 - 原仓有 6 条 PR，其中 2 条开放。Git 分支不包含 GitHub PR 讨论；删除前应单独归档。
-- 已核对 8 个不同 Git LFS 指针版本。指针不是原片；必须在目标仓重新拉取并逐个核对 SHA-256。
+- 已核对 8 个不同 Git LFS 指针版本。当前清单列出的对象合计 2,245,559,191 字节（不是全部历史版本总量）。指针不是原片；必须在目标仓重新拉取并逐个核对 SHA-256。
 
 | 分支 | 来源提交 |
 | --- | --- |
@@ -68,6 +68,8 @@
 | `videos/roadster-c-ramp.mp4` | `video/roadster-c-ramp` | 65532464 | `122790e147ed0b0275785cf25fa4d7508ac80799445c468b1afd0c8ad6847d07` |
 
 ### 旧 PR 索引
+
+[6 条 PR 的文字快照](legacy-pull-requests.json)已备份在本仓，包括标题、状态、说明、分支和提交编号。查询时的评论和评审列表为空。原 GitHub PR 不会因备份被重新创建；快照里的外链及附件仅为引用，不代表文件已迁入。
 
 - [#6 video: Claude 自我介绍 v1.0（30 秒粒子动态图形）](https://github.com/justinjay0214-svg/ai-video-archive/pull/6) · open
 - [#5 video: 颠倒 · DIAN DAO v1 + v2（v2 定稿，Three.js 三维电影感）](https://github.com/justinjay0214-svg/ai-video-archive/pull/5) · closed
