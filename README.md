@@ -22,6 +22,8 @@ Jason Liu 的作品集，收录动画短片、三维建模与游戏开发项目�
 - [超跑的魅力 · 极燃](works/the-allure-of-supercars/) · 短片项目
 - [仰望 U9 · 第四拍](works/the-fourth-beat/) · 策划中
 
+[作品集目录说明](works/README.md)
+
 ## 工具链
 
 Blender · Godot · FFmpeg · 瑞云云渲染 · Codex
