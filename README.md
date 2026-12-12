@@ -1,13 +1,17 @@
 # Jay Works
 
-jay 的作品集：视频、游戏开发、建模渲染。
+Jason Liu 的作品集，收录动画短片、三维建模与游戏开发项目。
 
-## 作品
+## 蝶梦之境 · The Butterfly Dream
 
-| 作品 | 类型 | 状态 |
-|---|---|---|
-| [《破晓》Aurora](works/aurora-dawn/) | Blender 动画短片 | 正片完成，展示版制作中 |
+[![线框勾勒城堡，白模显出建筑细节，蓝蝶落在白花上，阳光照亮湖畔城堡](works/aurora-dawn/previews/story.jpg)](works/aurora-dawn/)
+
+一只蓝蝶掠过花丛，镜头穿过枝叶，湖畔的城堡在晨光中显现。
+
+**Blender 动画短片** · 33 秒 · 竖屏 · 已完成
+
+[观看完整预览](https://raw.githubusercontent.com/justinjay0214-svg/jay-works/main/works/aurora-dawn/film/the-butterfly-dream.mp4) · [制作过程与模型下载](works/aurora-dawn/) · [渲染记录](works/aurora-dawn/docs/render-log.md)
 
 ## 工具链
 
-Blender · Godot · ffmpeg · 瑞云云渲染 · Codex
+Blender · Godot · FFmpeg · 瑞云云渲染 · Codex
