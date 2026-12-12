@@ -14,6 +14,8 @@ Jason Liu 的作品集，收录动画短片、三维建模与游戏开发项目�
 
 ## 其他短片与在制项目
 
+[下载 12 月 12–13 日归档原件](https://github.com/justinjay0214-svg/jay-works/releases/tag/films-2026-12-12-13)
+
 - [APEX · 赤焰](works/apex-crimson/) · 短片项目
 - [Astra · 一条线能走多远](works/the-distance-of-a-line/) · 短片项目
 - [太空电梯](works/space-elevator/) · 短片与版本记录
