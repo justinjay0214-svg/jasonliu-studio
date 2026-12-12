@@ -18,6 +18,20 @@
 
 《武家坡2021》《一点点》《颠倒》涉及已有歌曲或外部音乐；保留于私有仓，若未来再次公开，需先单独核对素材许可。第三方工具及许可证随原始历史保留，不当作个人作品发布。
 
+## 已复制的项目制作说明
+
+以下为 9 份旧仓制作 README 文本备份，保留原文。里面的相对链接仍指原工程位置，关联文件、模型、视频和 Git 历史尚未完整迁入。
+
+- [2026-10-14-a-share-life](legacy-project-notes/2026-10-14-a-share-life.md)
+- [2026-10-14-day-8741](legacy-project-notes/2026-10-14-day-8741.md)
+- [2026-10-14-wujiapo-2021-mv](legacy-project-notes/2026-10-14-wujiapo-2021-mv.md)
+- [2026-10-14-yidiandian-mv](legacy-project-notes/2026-10-14-yidiandian-mv.md)
+- [2026-10-15-diandao](legacy-project-notes/2026-10-15-diandao.md)
+- [2026-10-14-byd-truck-assembly](legacy-project-notes/2026-10-14-byd-truck-assembly.md)
+- [2026-10-20-roadster-c-ramp](legacy-project-notes/2026-10-20-roadster-c-ramp.md)
+- [2026-10-15-qunian-xiatian](legacy-project-notes/2026-10-15-qunian-xiatian.md)
+- [2026-11-10-claude-self-intro](legacy-project-notes/2026-11-10-claude-self-intro.md)
+
 ## 保留清单
 
 - 原默认分支上有 1483 个文件；包括作品、源工程、工具、缩略图和制作文档。

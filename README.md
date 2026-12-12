@@ -27,3 +27,7 @@ Jason Liu 的作品集，收录动画短片、三维建模与游戏开发项目�
 ## 工具链
 
 Blender · Godot · FFmpeg · 瑞云云渲染 · Codex
+
+## 旧视频项目
+
+[迁移清单与制作说明备份](archive/ai-video-migration.md)（私有整理中）。
