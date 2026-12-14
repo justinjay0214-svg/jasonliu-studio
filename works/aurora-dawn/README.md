@@ -2,9 +2,9 @@
 
 **Jason Liu 创作与制作** · Blender 动画短片 · 33 秒 · 1080 × 1920 · 24 fps
 
-[![线框城堡、白模、蝶翼和湖畔的晨光](previews/story.jpg)](https://raw.githubusercontent.com/justinjay0214-svg/jay-works/main/works/aurora-dawn/film/the-butterfly-dream.mp4)
+[![线框城堡、白模、蝶翼和湖畔的晨光](previews/story.jpg)](film/the-butterfly-dream.mp4)
 
-[观看 33 秒预览](https://raw.githubusercontent.com/justinjay0214-svg/jay-works/main/works/aurora-dawn/film/the-butterfly-dream.mp4) · [下载 Blender 工程](https://github.com/justinjay0214-svg/jay-works/archive/refs/heads/butterfly-dream-source.zip) · [高清封面](previews/cover.jpg)
+[观看 33 秒预览](film/the-butterfly-dream.mp4) · [下载 Blender 工程](https://github.com/justinjay0214-svg/jasonliu-studio/archive/refs/heads/butterfly-dream-source.zip) · [高清封面](previews/cover.jpg)
 
 ## 从一根线到一座城
 
@@ -22,7 +22,7 @@
 
 ## 打开模型
 
-[下载三个源工程](https://github.com/justinjay0214-svg/jay-works/archive/refs/heads/butterfly-dream-source.zip) · [Windows、macOS 与 Linux 解压说明](https://github.com/justinjay0214-svg/jay-works/blob/butterfly-dream-source/README.md)
+[下载三个源工程](https://github.com/justinjay0214-svg/jasonliu-studio/archive/refs/heads/butterfly-dream-source.zip) · [Windows、macOS 与 Linux 解压说明](https://github.com/justinjay0214-svg/jasonliu-studio/blob/butterfly-dream-source/README.md)
 
 下载约 533 MiB，解压后约 2 GiB。先解压 ZIP，再按说明合并 67 个分卷并解压。用 Blender 4.5.3 LTS 打开 **AuroraFilm.blend**，让 `Aurora_Score.wav` 和三个场景保持在同一目录。
 
