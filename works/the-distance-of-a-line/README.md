@@ -6,7 +6,7 @@
 
 | 版本 | 文件名 | 大小 |
 | --- | --- | --- |
-| 成片 | [astra-the-distance-of-a-line.mp4](https://github.com/justinjay0214-svg/jay-works/releases/download/films-2026-12-12-13/astra-the-distance-of-a-line.mp4) | 50.58 MiB |
+| 成片 | [astra-the-distance-of-a-line.mp4](https://github.com/justinjay0214-svg/jasonliu-studio/releases/download/films-2026-12-12-13/astra-the-distance-of-a-line.mp4) | 50.58 MiB |
 
 上表链接均为原文件，未重新编码。
 
