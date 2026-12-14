@@ -2,9 +2,9 @@
 
 **Jason Liu 出品** · 6.3 Astra 制作（片中署名） · 80 秒 · 24 fps · R10 定稿
 
-[![沿布鲁克林大桥望向曼哈顿，东河映出两岸的灯火](previews/bridge.jpg)](https://raw.githubusercontent.com/justinjay0214-svg/jay-works/main/works/brooklyn/film/brooklyn.mp4)
+[![沿布鲁克林大桥望向曼哈顿，东河映出两岸的灯火](previews/bridge.jpg)](film/brooklyn.mp4)
 
-[观看或下载 80 秒环境声版](https://raw.githubusercontent.com/justinjay0214-svg/jay-works/main/works/brooklyn/film/brooklyn.mp4) · [制作纪念海报](previews/record.png) · [八组 R9 与 R10 对照](previews/compare.jpg)
+[观看或下载 80 秒环境声版](film/brooklyn.mp4) · [制作纪念海报](previews/record.png) · [八组 R9 与 R10 对照](previews/compare.jpg)
 
 > 我们的主题应该是这座城市的美。
 > —— Jason Liu
