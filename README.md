@@ -1,43 +1,43 @@
-# Jay Works
+# Jason Liu Studio
 
-Jason Liu 的作品集，收录动画短片、三维建模与游戏开发项目。
+**Jason Liu 的独立影像作品集。** 从布鲁克林的桥面到湖畔的城堡，我用 Blender、程序化 3D 和声音设计做短片。这里可以看片，也可以翻看分镜、渲染记录和部分作品的源工程。
 
-## 布鲁克林的一天 · A Day in Brooklyn
+*An independent portfolio of animated short films, procedural 3D, and sound design. Watch the films, then explore how they were made.*
 
-[![暮色里的布鲁克林大桥，灯光沿桥面延伸至曼哈顿](works/brooklyn/previews/bridge.jpg)](works/brooklyn/)
+[观看《布鲁克林的一天》](works/brooklyn/film/brooklyn.mp4) · [观看《蝶梦之境》](works/aurora-dawn/film/the-butterfly-dream.mp4) · [下载已公开原件](https://github.com/justinjay0214-svg/jasonliu-studio/releases/tag/films-2026-12-12-13)
 
-两辆跑车在钢梁下并肩驶过。镜头越过桥索，跟着东河的渡轮走进纽约的一天。
+## 代表作 · Featured Films
 
-**Blender 城市动画短片** · 80 秒 · 横屏 · R10 已完成
+### 布鲁克林的一天 · A Day in Brooklyn
 
-[观看 80 秒环境声版](https://raw.githubusercontent.com/justinjay0214-svg/jay-works/main/works/brooklyn/film/brooklyn.mp4) · [制作过程与源码](works/brooklyn/) · [纪念海报](works/brooklyn/previews/record.png)
+[![暮色中的布鲁克林大桥与曼哈顿天际线](works/brooklyn/previews/bridge.jpg)](works/brooklyn/)
 
-## 蝶梦之境 · The Butterfly Dream
+**80 秒 · 横屏 · 环境声版**  
+两辆跑车驶过钢梁下方，镜头随即转向东河。从渡轮靠岸到曼哈顿亮灯，用一段旅程讲纽约的一天。  
+*From the bridge deck to the East River, a day in New York told through motion and ambient sound.*
 
-[![线框勾勒城堡，白模显出建筑细节，蓝蝶落在白花上，阳光照亮湖畔城堡](works/aurora-dawn/previews/story.jpg)](works/aurora-dawn/)
+[查看影片](works/brooklyn/film/brooklyn.mp4) · [分镜、制作过程与代码](works/brooklyn/) · [海报](works/brooklyn/previews/record.png)
 
-一只蓝蝶掠过花丛，镜头穿过枝叶，湖畔的城堡在晨光中显现。
+### 蝶梦之境 · The Butterfly Dream
 
-**Blender 动画短片** · 33 秒 · 竖屏 · 已完成
+[![城堡从线框到白模再到彩色渲染，蓝蝶停在白花上](works/aurora-dawn/previews/story.jpg)](works/aurora-dawn/)
 
-[观看完整预览](https://raw.githubusercontent.com/justinjay0214-svg/jay-works/main/works/aurora-dawn/film/the-butterfly-dream.mp4) · [制作过程与模型下载](works/aurora-dawn/) · [渲染记录](works/aurora-dawn/docs/render-log.md)
+**33 秒 · 竖屏 · Blender 动画**  
+一座湖畔城堡从线框显出轮廓。蝴蝶的翅膀先变蓝，随后整个画面恢复色彩。  
+*A lakeside castle takes shape in wireframe, clay, and color, with a blue butterfly leading the reveal.*
 
-## 其他短片与在制项目
+[查看影片](works/aurora-dawn/film/the-butterfly-dream.mp4) · [制作过程与 Blender 工程](works/aurora-dawn/) · [渲染记录](works/aurora-dawn/docs/render-log.md)
 
-[下载 12 月 12–13 日归档原件](https://github.com/justinjay0214-svg/jay-works/releases/tag/films-2026-12-12-13)
+## 更多作品 · More Work
 
-- [APEX · 赤焰](works/apex-crimson/) · 短片项目
-- [Astra · 一条线能走多远](works/the-distance-of-a-line/) · 短片项目
-- [太空电梯](works/space-elevator/) · 短片与版本记录
-- [超跑的魅力 · 极燃](works/the-allure-of-supercars/) · 短片项目
-- [仰望 U9 · 第四拍](works/the-fourth-beat/) · 策划中
+- [APEX · 赤焰](works/apex-crimson/)：用代码构建的虚拟超跑短片，附源代码和 GLB／USDZ 静态车模。
+- [Astra · 一条线能走多远](works/the-distance-of-a-line/)：40 秒动画短片，原片保留独立字幕轨。
+- [太空电梯 · Space Elevator](works/space-elevator/)：科幻短片与声音实验，收录多个剪辑版本和独立混音。
+- [超跑的魅力 · 极燃](works/the-allure-of-supercars/)：实拍剪辑与声音设计，当前公开项目介绍和素材署名。
+- [仰望 U9 · 第四拍](works/the-fourth-beat/)：独立短片概念，目前公开的是创作方案。
 
-[作品集目录说明](works/README.md)
+## 制作资料 · Behind the Scenes
 
-## 工具链
+各项目页分别注明可观看的版本、可下载的原件及制作署名。源工程、模型和音轨以项目页列出的版本为准。
 
-Blender · Godot · FFmpeg · 瑞云云渲染 · Codex
-
-## 旧视频项目
-
-[迁移清单与制作说明备份](archive/ai-video-migration.md)（私有整理中）。
+[原件下载 · Releases](https://github.com/justinjay0214-svg/jasonliu-studio/releases/tag/films-2026-12-12-13) · [作品目录与文件说明](works/README.md)
