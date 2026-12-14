@@ -1,0 +1,38 @@
+BROOKLYN   /   R10
+出品  JASON LIU     制作  6.3 ASTRA
+片头为创作过程的动画演绎，模型名称与署名按创作者的片中文字要求保留。
+车模来源（CC BY 4.0，缩放、装配、修改材质、增加细节和动画）
+Ferrari 812 Super Fast GT3 · toddeppe https://sketchfab.com/3d-models/ferrari-812-super-fast-gt3-8fce17080c2142b5910c09d7e180bd1e
+Porsche 911 GT3 2022 · kevin (sohyalebret) https://sketchfab.com/3d-models/porsche-911-gt3-2022-39df8be273464c6980171f5758bfde97
+https://creativecommons.org/licenses/by/4.0/  ·  NYC Open Data  ·  © OpenStreetMap contributors https://www.openstreetmap.org/copyright
+Jason Liu 出品。片中“6.3 Astra 制作”为指定屏幕署名。
+原版音乐（公开预览未收录）　燕双鹰《微微辣》　https://c6.y.qq.com/base/fcgi-bin/u?__=TBvBB60kqM6q
+R7 建筑与环境素材   NYC Open Data Building Footprints, OpenFreeMap, © OpenMapTiles, 3D Model Repository, Poly Haven, Microsoft Rocketbox, ProceduralBuildingsThreeJS.
+Lennart Demes   https://ambientcg.com/view?id=Facade002   https://ambientcg.com/view?id=Facade009   https://ambientcg.com/view?id=Facade017
+天空   Greg Zaal, Poly Haven   https://polyhaven.com/a/the_sky_is_on_fire
+片头为创作过程的动画演绎。桥面俯冲和迎车使用瑞云 RTX 5090。车尾跟拍使用 GarageFarm GPU。
+
+声音   仅作影片中的混合音轨使用，已剪辑并进行均衡、声像和动态处理。
+Florian Reichelt  https://freesound.org/people/florianreichelt/sounds/457560/
+mharo  https://freesound.org/people/mharo/sounds/55727/
+Beetlemuse  https://freesound.org/people/Beetlemuse/sounds/678961/
+Mixkit Sound Effects   https://mixkit.co/license/
+车辆 1538  https://mixkit.co/free-sound-effects/car/
+旋翼和气流 2700, 2704, 2705  https://mixkit.co/free-sound-effects/helicopter/
+风声 2427  https://mixkit.co/free-sound-effects/wind/
+港湾及渡轮 1183, 1185, 1208  https://mixkit.co/free-sound-effects/ocean/
+球场 2081, 2084, 2093  https://mixkit.co/free-sound-effects/basketball/
+公园、列车和夜间街道 2932, 2681, 2678  https://mixkit.co/free-sound-effects/city/
+字体   Cinzel Medium，Noto Serif CJK SC。
+
+BROOKLYN  /  R10　布鲁克林的一天　·　1080p　·　24 fps
+原片与制作过程均为创作演绎。以下素材经取样、色彩调整、纹理提取和透视投影后用于 R10，保留原片的 3D 摄像机运动及构图。
+Luca Bravo　Manhattan in the distance　CC0
+https://commons.wikimedia.org/wiki/File:Manhattan_in_the_distance_(Unsplash).jpg
+Bpp88520　NY brooklyn bridge　CC0
+https://commons.wikimedia.org/wiki/File:NY_brooklyn_bridge.png
+bikesharedude　Lower Manhattan　Public Domain
+https://commons.wikimedia.org/wiki/File:Lower_Manhattan_-_Flickr_id_27094037548.jpg
+公有领域贡献说明　https://creativecommons.org/publicdomain/zero/1.0/
+路面　Poly Haven　Asphalt 02　https://polyhaven.com/a/asphalt_02
+后期采用多层摄影纹理投影、表面法线补光、三帧神经网络时域修复与动态合成。保留 R8 原声混音和 R9 的光流变速片尾。拍摄视角、窗光和人物为艺术创作。

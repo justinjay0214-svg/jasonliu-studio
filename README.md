@@ -2,6 +2,16 @@
 
 Jason Liu 的作品集，收录动画短片、三维建模与游戏开发项目。
 
+## 布鲁克林的一天 · A Day in Brooklyn
+
+[![暮色里的布鲁克林大桥，灯光沿桥面延伸至曼哈顿](works/brooklyn/previews/bridge.jpg)](works/brooklyn/)
+
+两辆跑车在钢梁下并肩驶过。镜头越过桥索，跟着东河的渡轮走进纽约的一天。
+
+**Blender 城市动画短片** · 80 秒 · 横屏 · R10 已完成
+
+[观看 80 秒环境声版](https://raw.githubusercontent.com/justinjay0214-svg/jay-works/main/works/brooklyn/film/brooklyn.mp4) · [制作过程与源码](works/brooklyn/) · [纪念海报](works/brooklyn/previews/record.png)
+
 ## 蝶梦之境 · The Butterfly Dream
 
 [![线框勾勒城堡，白模显出建筑细节，蓝蝶落在白花上，阳光照亮湖畔城堡](works/aurora-dawn/previews/story.jpg)](works/aurora-dawn/)
