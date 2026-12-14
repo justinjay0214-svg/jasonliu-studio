@@ -1,6 +1,6 @@
 # Jason Liu Studio
 
-**Jason Liu 的独立影像作品集。** 从布鲁克林的桥面到湖畔的城堡，我用 Blender、程序化 3D 和声音设计做短片。这里可以看片，也可以翻看分镜、渲染记录和部分作品的源工程。
+**Jason Liu 的独立影像作品集。** 这里收录 Blender 动画短片、程序化 3D 与声音设计。除了看片，你也可以翻看分镜、渲染记录和部分源工程。每部作品的创意与制作分工见项目页。
 
 *An independent portfolio of animated short films, procedural 3D, and sound design. Watch the films, then explore how they were made.*
 
@@ -15,6 +15,9 @@
 **80 秒 · 横屏 · 环境声版**  
 两辆跑车驶过钢梁下方，镜头随即转向东河。从渡轮靠岸到曼哈顿亮灯，用一段旅程讲纽约的一天。  
 *From the bridge deck to the East River, a day in New York told through motion and ambient sound.*
+
+**创意方向：Jason Liu｜制作：GPT‑6.3 Astra（Blender）**  
+*Creative direction: Jason Liu · Production: GPT‑6.3 Astra (Blender)*
 
 [查看影片](works/brooklyn/film/brooklyn.mp4) · [分镜、制作过程与代码](works/brooklyn/) · [海报](works/brooklyn/previews/record.png)
 
