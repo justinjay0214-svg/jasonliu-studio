@@ -4,7 +4,7 @@
 
 *An independent portfolio of animated short films, procedural 3D, and sound design. Watch the films, then explore how they were made.*
 
-[观看《布鲁克林的一天》](works/brooklyn/film/brooklyn.mp4) · [观看《蝶梦之境》](works/aurora-dawn/film/the-butterfly-dream.mp4) · [下载已公开原件](https://github.com/justinjay0214-svg/jasonliu-studio/releases/tag/films-2026-12-12-13)
+[《布鲁克林的一天》｜720p 环境声版](works/brooklyn/film/brooklyn.mp4) · [观看《蝶梦之境》](works/aurora-dawn/film/the-butterfly-dream.mp4) · [APEX／Astra／太空电梯原件下载](https://github.com/justinjay0214-svg/jasonliu-studio/releases/tag/films-2026-12-12-13)
 
 ## 代表作 · Featured Films
 
@@ -19,7 +19,7 @@
 **创意方向：Jason Liu｜制作：GPT‑6.3 Astra（Blender）**  
 *Creative direction: Jason Liu · Production: GPT‑6.3 Astra (Blender)*
 
-[查看影片](works/brooklyn/film/brooklyn.mp4) · [分镜、制作过程与代码](works/brooklyn/) · [海报](works/brooklyn/previews/record.png)
+[720p 环境声版 MP4](works/brooklyn/film/brooklyn.mp4) · [分镜、制作过程与代码](works/brooklyn/) · [海报](works/brooklyn/previews/record.png)
 
 ### 蝶梦之境 · The Butterfly Dream
 
@@ -43,4 +43,4 @@
 
 各项目页分别注明可观看的版本、可下载的原件及制作署名。源工程、模型和音轨以项目页列出的版本为准。
 
-[原件下载 · Releases](https://github.com/justinjay0214-svg/jasonliu-studio/releases/tag/films-2026-12-12-13) · [作品目录与文件说明](works/README.md)
+[APEX／Astra／太空电梯原件 · Releases](https://github.com/justinjay0214-svg/jasonliu-studio/releases/tag/films-2026-12-12-13) · [作品目录与文件说明](works/README.md)
