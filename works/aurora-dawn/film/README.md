@@ -1,6 +1,6 @@
 # 蝶梦之境 · 交付文件
 
-[观看 33 秒预览](https://raw.githubusercontent.com/justinjay0214-svg/jay-works/main/works/aurora-dawn/film/the-butterfly-dream.mp4) · [封面](../previews/cover.jpg) · [返回作品页](../)
+[33 秒预览文件（540 × 960，可下载）](the-butterfly-dream.mp4) · [封面](../previews/cover.jpg) · [返回作品页](../)
 
 仓库中的 [the-butterfly-dream.mp4](the-butterfly-dream.mp4) 保留全部 792 帧及配乐，分辨率为 540 × 960。原始交付文件另存，以下清单供核对。
 
